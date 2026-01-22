@@ -108,7 +108,7 @@ function App() {
 
 
         {/* Adaptation Form Page */}
-        <Route path="/adaptation" element={<AdaptationForm />} />
+        {/* <Route path="/adaptation" element={<AdaptationForm />} /> */}
 
         {/* Authentication Page */}
         <Route path="/auth" element={<Auth />} />
